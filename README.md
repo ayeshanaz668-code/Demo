@@ -1,2 +1,2 @@
 DIGITIZING EMBROIDERY
-Designinig
+
