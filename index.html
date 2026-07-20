@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Digitizing Embroidery</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Arial, sans-serif;
+      }
+
+      body {
+        background: #fefcf9;
+        color: #111;
+      }
+
+      /* =========================
+        TOP INFORMATION BAR
+========================= */
+
+      .top-bar {
+        background: #111827;
+        color: white;
+        padding: 10px 60px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        font-size: 14px;
+      }
+
+      .top-bar span {
+        margin-right: 25px;
+      }
+
+      .top-bar a {
+        color: white;
+        text-decoration: none;
+        margin-left: 15px;
+      }
+
+      .top-bar a:hover {
+        color: #d63384;
+      }
+
+      /* =========================
+        HEADER
+========================= */
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        padding: 20px 60px;
+
+        background: #fefcf9;
+      }
+
+      .logo {
+        font-size: 20px;
+        font-weight: 800;
+        color: #007bff;
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 28px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #222;
+        font-size: 15px;
+        font-weight: 500;
+      }
+
+      .nav-links a:hover {
+        color: #007bff;
+      }
+
+      .btn-quote {
+        background: #d63384;
+        color: white;
+
+        padding: 10px 22px;
+
+        border-radius: 25px;
+
+        text-decoration: none;
+
+        font-weight: 600;
+      }
+
+      /* =========================
+        HERO SECTION
+========================= */
+
+      .hero {
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        padding: 60px;
+
+        gap: 40px;
+      }
+
+      .hero-text {
+        flex: 1;
+      }
+
+      .subtitle {
+        display: inline-block;
+
+        background: #f3e8ff;
+
+        color: #a855f7;
+
+        font-size: 13px;
+
+        padding: 6px 14px;
+
+        border-radius: 20px;
+
+        margin-bottom: 15px;
+
+        font-weight: 500;
+      }
+
+      .hero-text h1 {
+        font-size: 50px;
+
+        line-height: 1.2;
+
+        font-weight: 800;
+      }
+
+      .hero-text h1 span {
+        color: #007bff;
+      }
+
+      .description {
+        color: #6b7280;
+
+        margin-top: 20px;
+
+        line-height: 1.7;
+
+        font-size: 15px;
+
+        max-width: 520px;
+      }
+
+      .hero-img {
+        flex: 1;
+      }
+
+      .hero-img img {
+        width: 100%;
+
+        height: 450px;
+
+        object-fit: cover;
+
+        border-radius: 20px;
+
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      @media (max-width: 900px) {
+        .top-bar {
+          display: none;
+        }
+
+        .navbar {
+          padding: 20px 30px;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .hero {
+          flex-direction: column;
+
+          padding: 30px;
+        }
+
+        .hero-text h1 {
+          font-size: 36px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- =========================
+        TOP BAR
+========================= -->
+
+    <div class="top-bar">
+      <div>
+        <span>📞 +92 335 7836143</span>
+
+        <span>✉ Digitizing Embroidery Service</span>
+      </div>
+
+      <div>
+        <a href="#">Facebook</a>
+
+        <a href="#">Instagram</a>
+
+        <a href="#">WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- =========================
+        HEADER
+========================= -->
+
+    <header class="navbar">
+      <div class="logo">DIGITIZING EMBROIDERY</div>
+
+      <nav>
+        <ul class="nav-links">
+          <li>
+            <a href="#">Home</a>
+          </li>
+
+          <li>
+            <a href="#services">Services</a>
+          </li>
+
+          <li>
+            <a href="#portfolio">Portfolio</a>
+          </li>
+
+          <li>
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn-quote"> Get Quote </a>
+    </header>
+
+    <!-- =========================
+        HERO SECTION
+========================= -->
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="subtitle">Professional Digitizing Embroidery</p>
+
+        <h1>
+          Premium <br />
+
+          <span>Digitizing</span> <br />
+
+          Embroidery Services
+        </h1>
+
+        <p class="description">
+          We provide professional digitizing embroidery services for logos,
+          caps, jackets, uniforms and fashion brands. High quality embroidery
+          files with fast turnaround and perfect stitch quality.
+        </p>
+      </div>
+
+      <div class="hero-img">
+        <img
+          src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=900"
+          alt="Digitizing Embroidery Machine"
+        />
+      </div>
+    </section>
+    <!-- =========================
+        SERVICES SECTION
+========================= -->
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="title">
+          <h2>Our Services</h2>
+
+          <p>
+            Professional Digitizing Embroidery solutions for brands worldwide.
+          </p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="icon">🧵</div>
+
+            <h3>Logo Digitizing</h3>
+
+            <p>
+              High quality digitizing embroidery for logos with clean stitches.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🧢</div>
+
+            <h3>Cap Digitizing</h3>
+
+            <p>Professional embroidery files for caps and hats.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">👕</div>
+
+            <h3>Left Chest Designs</h3>
+
+            <p>Perfect digitizing embroidery for shirts and uniforms.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🧥</div>
+
+            <h3>Jacket Designs</h3>
+
+            <p>Large embroidery designs with premium stitch quality.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">⭐</div>
+
+            <h3>3D Puff Embroidery</h3>
+
+            <p>Premium raised embroidery digitizing for fashion brands.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">⚡</div>
+
+            <h3>Fast Delivery</h3>
+
+            <p>Quick turnaround with quality checked embroidery files.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+        WHY CHOOSE US
+========================= -->
+
+    <section class="section">
+      <div class="container">
+        <div class="title">
+          <h2>Why Choose Us</h2>
+        </div>
+
+        <div class="grid four">
+          <div class="card">
+            <div class="icon">🚀</div>
+
+            <h3>Fast Turnaround</h3>
+
+            <p>Design delivery within hours.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">✅</div>
+
+            <h3>Quality Work</h3>
+
+            <p>Machine tested digitizing embroidery files.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">🔄</div>
+
+            <h3>Free Revision</h3>
+
+            <p>Changes until satisfaction.</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">💰</div>
+
+            <h3>Affordable Service</h3>
+
+            <p>Professional digitizing embroidery at best rates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+        OUR PORTFOLIO
+========================= -->
+
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="title">
+          <h2>Our Portfolio</h2>
+
+          <p>Computer based digitizing embroidery designs.</p>
+        </div>
+
+        <div class="grid">
+          <!-- Design 1 -->
+
+          <div class="card portfolio-card">
+            <img
+              src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=700"
+            />
+
+            <h3>Animal Digitizing</h3>
+
+            <p>Creative animal embroidery digitizing designs.</p>
+          </div>
+
+          <!-- Design 2 -->
+
+          <div class="card portfolio-card">
+            <img
+              src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=700"
+            />
+
+            <h3>Cartoon Designs</h3>
+
+            <p>Professional cartoon digitizing embroidery.</p>
+          </div>
+
+          <!-- Design 3 -->
+
+          <div class="card portfolio-card">
+            <img
+              src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=700"
+            />
+
+            <h3>Computer Digitizing</h3>
+
+            <p>Modern embroidery software work.</p>
+          </div>
+
+          <!-- Design 4 -->
+
+          <div class="card portfolio-card">
+            <img
+              src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=700"
+            />
+
+            <h3>Logo Embroidery</h3>
+
+            <p>Custom logo digitizing embroidery.</p>
+          </div>
+
+          <!-- Design 5 -->
+
+          <div class="card portfolio-card">
+            <img
+              src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=700"
+            />
+
+            <h3>Embroidery Machine Work</h3>
+
+            <p>Professional machine embroidery production.</p>
+          </div>
+
+          <!-- Design 6 -->
+
+          <div class="card portfolio-card">
+            <img
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700"
+            />
+
+            <h3>Fashion Embroidery</h3>
+
+            <p>Creative embroidery designs for clothing brands.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .section {
+        padding: 80px 0;
+      }
+
+      .container {
+        max-width: 1200px;
+
+        margin: auto;
+
+        padding: 0 60px;
+      }
+
+      .title {
+        text-align: center;
+
+        margin-bottom: 50px;
+      }
+
+      .title h2 {
+        font-size: 45px;
+
+        color: #007bff;
+      }
+
+      .title p {
+        color: #6b7280;
+
+        margin-top: 10px;
+      }
+
+      .grid {
+        display: grid;
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 25px;
+      }
+
+      .grid.four {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .card {
+        background: #fdf8f2;
+
+        padding: 30px;
+
+        border-radius: 25px;
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+        transition: 0.4s;
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+      }
+
+      .icon {
+        font-size: 45px;
+
+        margin-bottom: 15px;
+      }
+
+      .card h3 {
+        margin-bottom: 10px;
+
+        font-size: 22px;
+      }
+
+      .card p {
+        color: #6b7280;
+
+        line-height: 1.6;
+      }
+
+      .portfolio-card {
+        overflow: hidden;
+      }
+
+      .portfolio-card img {
+        width: 100%;
+
+        height: 230px;
+
+        object-fit: cover;
+
+        border-radius: 20px;
+
+        margin-bottom: 20px;
+      }
+
+      @media (max-width: 900px) {
+        .grid,
+        .grid.four {
+          grid-template-columns: 1fr;
+        }
+
+        .container {
+          padding: 0 25px;
+        }
+      }
+    </style>
+    <!-- =========================
+        CLIENT REVIEWS
+========================= -->
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="title">
+          <h2>Client Reviews</h2>
+
+          <p>Our customers love our Digitizing Embroidery service.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card review">
+            <div class="profile">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" />
+
+              <div>
+                <h3>James Anderson</h3>
+
+                <span>★★★★★</span>
+              </div>
+            </div>
+
+            <p>
+              Great service and perfect embroidery files. The quality was
+              excellent.
+            </p>
+          </div>
+
+          <div class="card review">
+            <div class="profile">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" />
+
+              <div>
+                <h3>Emily Johnson</h3>
+
+                <span>★★★★★</span>
+              </div>
+            </div>
+
+            <p>
+              Very professional work. Fast delivery and amazing stitch quality.
+            </p>
+          </div>
+
+          <div class="card review">
+            <div class="profile">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" />
+
+              <div>
+                <h3>Michael Williams</h3>
+
+                <span>★★★★★</span>
+              </div>
+            </div>
+
+            <p>My logo was digitized perfectly. Highly recommended service.</p>
+          </div>
+
+          <div class="card review">
+            <div class="profile">
+              <img src="https://randomuser.me/api/portraits/women/65.jpg" />
+
+              <div>
+                <h3>Sarah Miller</h3>
+
+                <span>★★★★★</span>
+              </div>
+            </div>
+
+            <p>Excellent experience. The embroidery design came out perfect.</p>
+          </div>
+
+          <div class="card review">
+            <div class="profile">
+              <img src="https://randomuser.me/api/portraits/men/68.jpg" />
+
+              <div>
+                <h3>Daniel Smith</h3>
+
+                <span>★★★★★</span>
+              </div>
+            </div>
+
+            <p>
+              Affordable service with professional quality. Will order again.
+            </p>
+          </div>
+
+          <div class="card review">
+            <div class="profile">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" />
+
+              <div>
+                <h3>Sophia Brown</h3>
+
+                <span>★★★★★</span>
+              </div>
+            </div>
+
+            <p>Quick response and excellent Digitizing Embroidery service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+        FOOTER
+========================= -->
+
+    <footer id="contact">
+      <h2>DIGITIZING EMBROIDERY</h2>
+
+      <p>Professional embroidery digitizing services worldwide.</p>
+
+      <p>📞 +92 335 7836143</p>
+
+      <p>✉ Digitizing Embroidery Service</p>
+    </footer>
+
+    <!-- =========================
+     PROFESSIONAL WHATSAPP BUTTON
+========================= -->
+
+    <div class="whatsapp-container">
+      <div class="whatsapp-popup">
+        <p>How can I help you?</p>
+      </div>
+
+      <a
+        href="https://wa.me/923357836143?text=Hello%2C%20I%20need%20digitizing%20embroidery%20service"
+        target="_blank"
+        class="whatsapp-btn"
+      >
+        <span class="pulse"></span>
+
+        <svg viewBox="0 0 32 32">
+          <path
+            fill="white"
+            d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4 1.5 6.3 1.5 7.2 0 13-5.8 13-13S23.2 3 16 3z"
+          />
+        </svg>
+      </a>
+    </div>
+
+    <style>
+      .profile {
+        display: flex;
+
+        align-items: center;
+
+        gap: 15px;
+
+        margin-bottom: 20px;
+      }
+
+      .profile img {
+        width: 60px;
+
+        height: 60px;
+
+        border-radius: 50%;
+      }
+
+      .profile span {
+        color: #fbbf24;
+      }
+
+      footer {
+        background: #111827;
+
+        color: white;
+
+        text-align: center;
+
+        padding: 45px;
+
+        margin-top: 40px;
+      }
+
+      footer h2 {
+        margin-bottom: 15px;
+
+        color: white;
+      }
+
+      /* =========================
+     WHATSAPP CSS
+========================= */
+
+      .whatsapp-container {
+        position: fixed;
+
+        right: 25px;
+
+        bottom: 25px;
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 15px;
+
+        z-index: 999;
+      }
+
+      .whatsapp-popup {
+        background: white;
+
+        padding: 12px 18px;
+
+        border-radius: 12px;
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+        animation: popup 2s infinite;
+      }
+
+      .whatsapp-popup p {
+        font-size: 14px;
+
+        font-weight: 600;
+
+        color: #555;
+      }
+
+      @keyframes popup {
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+
+      .whatsapp-btn {
+        width: 65px;
+
+        height: 65px;
+
+        background: #25d366;
+
+        border-radius: 50%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        position: relative;
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+
+        transition: 0.3s;
+      }
+
+      .whatsapp-btn:hover {
+        transform: scale(1.15) rotate(5deg);
+      }
+
+      .whatsapp-btn svg {
+        width: 35px;
+
+        height: 35px;
+
+        z-index: 2;
+      }
+
+      .pulse {
+        position: absolute;
+
+        width: 100%;
+
+        height: 100%;
+
+        background: #25d366;
+
+        border-radius: 50%;
+
+        animation: pulse 1.8s infinite;
+      }
+
+      @keyframes pulse {
+        100% {
+          transform: scale(1.7);
+
+          opacity: 0;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .whatsapp-popup {
+          display: none;
+        }
+
+        .whatsapp-btn {
+          width: 58px;
+
+          height: 58px;
+        }
+      }
+    </style>
+
+    <script>
+      const whatsappBtn = document.querySelector(".whatsapp-btn");
+
+      whatsappBtn.addEventListener("click", () => {
+        whatsappBtn.style.transform = "scale(.9)";
+
+        setTimeout(() => {
+          whatsappBtn.style.transform = "scale(1)";
+        }, 200);
+      });
+    </script>
+  </body>
+</html>
